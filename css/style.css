@@ -1,0 +1,424 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: rgb(188, 180, 180);
+}
+
+.welcome {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+
+    background:
+    radial-gradient(circle at top, #39251d, #080808 65%);
+}
+
+.content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #d5ae72;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(40px, 8vw, 75px);
+    color: #e8c58b;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.description {
+    color: #bdbdbd;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+button {
+    padding: 15px 35px;
+    background: linear-gradient(135deg, #e8c58b, #a87539);
+    border: none;
+    border-radius: 30px;
+    color: #111;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #d5ae72;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #d5ae72;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .welcome {
+        min-height: 100svh;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}
+
+
+/* Surprise Section */
+
+.surprise {
+    min-height: 100svh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+
+    background:
+    radial-gradient(circle, #42251f, #080808 70%);
+}
+
+.surprise-content {
+    max-width: 600px;
+    animation: fadeIn 1.5s ease;
+}
+
+.surprise-subtitle {
+    color: #d5ae72;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.surprise h1 {
+    font-size: clamp(35px, 8vw, 65px);
+}
+
+.cake {
+    font-size: 100px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+.surprise h2 {
+    color: #e8c58b;
+    margin-bottom: 20px;
+}
+
+.surprise p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Birthday Letter */
+
+.letter-section {
+    min-height: 100svh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 18px;
+
+    background:
+    radial-gradient(circle at top, #39251d, #080808 70%);
+}
+
+.letter-card {
+    width: 100%;
+    max-width: 550px;
+    padding: 35px 25px;
+    text-align: center;
+
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(232,197,139,0.4);
+    border-radius: 20px;
+
+    box-shadow: 0 0 35px rgba(213,174,114,0.12);
+
+    animation: fadeIn 1.2s ease;
+}
+
+.letter-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.letter-subtitle {
+    color: #d5ae72;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.letter-card h1 {
+    font-size: 27px;
+    color: #e8c58b;
+    margin-bottom: 25px;
+}
+
+.letter-message p {
+    color: #ddd;
+    line-height: 1.9;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.letter-message h2 {
+    color: #e8c58b;
+    margin: 25px 0;
+}
+
+@media (max-width: 600px) {
+
+    .letter-card {
+        padding: 30px 18px;
+    }
+
+    .letter-card h1 {
+        font-size: 23px;
+    }
+
+    .letter-message p {
+        font-size: 13px;
+    }
+
+}
+
+/* Photo Gallery */
+
+.gallery-section {
+    min-height: 100svh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+
+    background:
+    radial-gradient(circle at top, #39251d, #080808 70%);
+}
+
+.gallery-content {
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+    animation: fadeIn 1.2s ease;
+}
+
+.gallery-subtitle {
+    color: #d5ae72;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.gallery-content h1 {
+    font-size: clamp(32px, 6vw, 55px);
+}
+
+.gallery-description {
+    color: #bbb;
+    margin: 15px 0 35px;
+}
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.photo-card {
+    padding: 12px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid #a87539;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.photo-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #a87539;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.photo-card h3 {
+    color: #e8c58b;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+
+    .photo-gallery {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .photo-card img {
+        height: 250px;
+    }
+
+}
+
+
+/* Final Birthday Surprise */
+
+.final-section {
+    min-height: 100svh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px 20px;
+    position: relative;
+    overflow: hidden;
+
+    background:
+    radial-gradient(circle at center, #49251f, #080808 75%);
+}
+
+.final-content {
+    max-width: 600px;
+    position: relative;
+    z-index: 2;
+    animation: fadeIn 1.5s ease;
+}
+
+.final-emoji {
+    font-size: 85px;
+    animation: bounce 2s infinite;
+}
+
+.final-subtitle {
+    color: #d5ae72;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin: 25px 0;
+}
+
+.final-content h1 {
+    font-size: clamp(38px, 8vw, 70px);
+    text-shadow: 0 0 25px #d5ae72;
+}
+
+.final-content h2 {
+    color: #e8c58b;
+    margin: 20px 0;
+}
+
+.final-message {
+    color: #ddd;
+    line-height: 2;
+    font-size: 15px;
+    white-space: pre-line;
+    margin: 25px 0;
+}
+
+.heart {
+    font-size: 35px;
+    margin-bottom: 30px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+/* Confetti */
+
+.confetti-container {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.confetti-piece {
+    position: absolute;
+    top: -20px;
+    width: 9px;
+    height: 14px;
+    background: #e8c58b;
+    animation: fall 4s linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .final-message {
+        font-size: 14px;
+    }
+
+    .final-emoji {
+        font-size: 70px;
+    }
+
+}
